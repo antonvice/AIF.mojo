@@ -1,0 +1,522 @@
+{
+  "schema_version": 1,
+  "kind": "native_policy_smoke",
+  "fixtures": {
+    "frozen_lake": {
+      "grid_size": 2,
+      "n_states": 8,
+      "n_static": 2,
+      "n_actions": 5,
+      "n_observation_channels": 12,
+      "n_observation_types": 2,
+      "goal_form": "theta_preference"
+    },
+    "wumpus_world": {
+      "grid_size": 2,
+      "n_states": 8,
+      "n_static": 2,
+      "n_actions": 5,
+      "n_observation_channels": 7,
+      "n_observation_types": 2,
+      "goal_form": "theta_preference"
+    },
+    "rocksample": {
+      "grid_size": 2,
+      "n_states": 24,
+      "n_static": 2,
+      "n_actions": 6,
+      "n_observation_channels": 1,
+      "n_observation_types": 3,
+      "goal_form": "theta_preference"
+    },
+    "minigrid": {
+      "grid_size": 3,
+      "n_states": 108,
+      "n_static": 9,
+      "n_actions": 7,
+      "n_observation_channels": 9,
+      "n_observation_types": 11,
+      "goal_form": "terminal"
+    }
+  },
+  "dtype": "Float32",
+  "transition_path": "dense",
+  "planning_horizon": 1,
+  "planning_iterations": 1,
+  "compile_seconds": 11.631031291093677,
+  "case_count": 32,
+  "cases": [
+    {
+      "environment": "frozen_lake",
+      "planning_method": "loopy-vbp",
+      "native_policy": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "selected_action": 0,
+      "native_execution_share_s": 0.04472240625182167,
+      "result_file": "frozen_lake/loopy-vbp.json"
+    },
+    {
+      "environment": "frozen_lake",
+      "planning_method": "loopy",
+      "native_policy": [
+        0.25853956,
+        0.17682554,
+        0.17682554,
+        0.25853956,
+        0.12926978
+      ],
+      "selected_action": 0,
+      "native_execution_share_s": 0.04472240625182167,
+      "result_file": "frozen_lake/loopy.json"
+    },
+    {
+      "environment": "frozen_lake",
+      "planning_method": "region-extended",
+      "native_policy": [
+        0.25853962,
+        0.17682546,
+        0.17682546,
+        0.25853962,
+        0.12926987
+      ],
+      "selected_action": 0,
+      "native_execution_share_s": 0.04472240625182167,
+      "result_file": "frozen_lake/region-extended.json"
+    },
+    {
+      "environment": "frozen_lake",
+      "planning_method": "dyn-channel",
+      "native_policy": [
+        0.2585395,
+        0.17682557,
+        0.17682557,
+        0.2585395,
+        0.12926981
+      ],
+      "selected_action": 0,
+      "native_execution_share_s": 0.04472240625182167,
+      "result_file": "frozen_lake/dyn-channel.json"
+    },
+    {
+      "environment": "frozen_lake",
+      "planning_method": "nuijten",
+      "native_policy": [
+        0.25853953,
+        0.17682558,
+        0.17682558,
+        0.25853953,
+        0.12926982
+      ],
+      "selected_action": 0,
+      "native_execution_share_s": 0.04472240625182167,
+      "result_file": "frozen_lake/nuijten.json"
+    },
+    {
+      "environment": "frozen_lake",
+      "planning_method": "vbp-channel",
+      "native_policy": [
+        0.2585397,
+        0.17682536,
+        0.17682536,
+        0.2585397,
+        0.12926991
+      ],
+      "selected_action": 0,
+      "native_execution_share_s": 0.04472240625182167,
+      "result_file": "frozen_lake/vbp-channel.json"
+    },
+    {
+      "environment": "frozen_lake",
+      "planning_method": "precise-info-seeking",
+      "native_policy": [
+        0.2585395,
+        0.17682557,
+        0.17682557,
+        0.2585395,
+        0.12926981
+      ],
+      "selected_action": 0,
+      "native_execution_share_s": 0.04472240625182167,
+      "result_file": "frozen_lake/precise-info-seeking.json"
+    },
+    {
+      "environment": "frozen_lake",
+      "planning_method": "active-inference",
+      "native_policy": [
+        0.2585395,
+        0.17682557,
+        0.17682557,
+        0.2585395,
+        0.12926981
+      ],
+      "selected_action": 0,
+      "native_execution_share_s": 0.04472240625182167,
+      "result_file": "frozen_lake/active-inference.json"
+    },
+    {
+      "environment": "wumpus_world",
+      "planning_method": "loopy-vbp",
+      "native_policy": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "selected_action": 2,
+      "native_execution_share_s": 0.0021673957526218146,
+      "result_file": "wumpus_world/loopy-vbp.json"
+    },
+    {
+      "environment": "wumpus_world",
+      "planning_method": "loopy",
+      "native_policy": [
+        0.2461754,
+        0.033316217,
+        0.3512453,
+        0.2461754,
+        0.1230877
+      ],
+      "selected_action": 2,
+      "native_execution_share_s": 0.0021673957526218146,
+      "result_file": "wumpus_world/loopy.json"
+    },
+    {
+      "environment": "wumpus_world",
+      "planning_method": "region-extended",
+      "native_policy": [
+        0.2461754,
+        0.033316184,
+        0.3512453,
+        0.2461754,
+        0.123087764
+      ],
+      "selected_action": 2,
+      "native_execution_share_s": 0.0021673957526218146,
+      "result_file": "wumpus_world/region-extended.json"
+    },
+    {
+      "environment": "wumpus_world",
+      "planning_method": "dyn-channel",
+      "native_policy": [
+        0.24617536,
+        0.033316184,
+        0.35124543,
+        0.24617536,
+        0.12308774
+      ],
+      "selected_action": 2,
+      "native_execution_share_s": 0.0021673957526218146,
+      "result_file": "wumpus_world/dyn-channel.json"
+    },
+    {
+      "environment": "wumpus_world",
+      "planning_method": "nuijten",
+      "native_policy": [
+        0.24617542,
+        0.033316217,
+        0.35124517,
+        0.24617542,
+        0.123087764
+      ],
+      "selected_action": 2,
+      "native_execution_share_s": 0.0021673957526218146,
+      "result_file": "wumpus_world/nuijten.json"
+    },
+    {
+      "environment": "wumpus_world",
+      "planning_method": "vbp-channel",
+      "native_policy": [
+        0.24617542,
+        0.033316217,
+        0.35124517,
+        0.24617542,
+        0.123087764
+      ],
+      "selected_action": 2,
+      "native_execution_share_s": 0.0021673957526218146,
+      "result_file": "wumpus_world/vbp-channel.json"
+    },
+    {
+      "environment": "wumpus_world",
+      "planning_method": "precise-info-seeking",
+      "native_policy": [
+        0.24617542,
+        0.033316217,
+        0.35124517,
+        0.24617542,
+        0.123087764
+      ],
+      "selected_action": 2,
+      "native_execution_share_s": 0.0021673957526218146,
+      "result_file": "wumpus_world/precise-info-seeking.json"
+    },
+    {
+      "environment": "wumpus_world",
+      "planning_method": "active-inference",
+      "native_policy": [
+        0.24617536,
+        0.033316184,
+        0.35124543,
+        0.24617536,
+        0.12308774
+      ],
+      "selected_action": 2,
+      "native_execution_share_s": 0.0021673957526218146,
+      "result_file": "wumpus_world/active-inference.json"
+    },
+    {
+      "environment": "rocksample",
+      "planning_method": "loopy-vbp",
+      "native_policy": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "selected_action": 2,
+      "native_execution_share_s": 0.0028366093756631017,
+      "result_file": "rocksample/loopy-vbp.json"
+    },
+    {
+      "environment": "rocksample",
+      "planning_method": "loopy",
+      "native_policy": [
+        0.087803595,
+        0.087803595,
+        0.64878565,
+        0.087803595,
+        0.043901775,
+        0.043901775
+      ],
+      "selected_action": 2,
+      "native_execution_share_s": 0.0028366093756631017,
+      "result_file": "rocksample/loopy.json"
+    },
+    {
+      "environment": "rocksample",
+      "planning_method": "region-extended",
+      "native_policy": [
+        0.08780353,
+        0.08780353,
+        0.64878583,
+        0.08780353,
+        0.043901786,
+        0.043901786
+      ],
+      "selected_action": 2,
+      "native_execution_share_s": 0.0028366093756631017,
+      "result_file": "rocksample/region-extended.json"
+    },
+    {
+      "environment": "rocksample",
+      "planning_method": "dyn-channel",
+      "native_policy": [
+        0.08780353,
+        0.08780353,
+        0.64878583,
+        0.08780353,
+        0.043901786,
+        0.043901786
+      ],
+      "selected_action": 2,
+      "native_execution_share_s": 0.0028366093756631017,
+      "result_file": "rocksample/dyn-channel.json"
+    },
+    {
+      "environment": "rocksample",
+      "planning_method": "nuijten",
+      "native_policy": [
+        0.087803595,
+        0.087803595,
+        0.64878565,
+        0.087803595,
+        0.043901775,
+        0.043901775
+      ],
+      "selected_action": 2,
+      "native_execution_share_s": 0.0028366093756631017,
+      "result_file": "rocksample/nuijten.json"
+    },
+    {
+      "environment": "rocksample",
+      "planning_method": "vbp-channel",
+      "native_policy": [
+        0.087803595,
+        0.087803595,
+        0.64878565,
+        0.087803595,
+        0.043901775,
+        0.043901775
+      ],
+      "selected_action": 2,
+      "native_execution_share_s": 0.0028366093756631017,
+      "result_file": "rocksample/vbp-channel.json"
+    },
+    {
+      "environment": "rocksample",
+      "planning_method": "precise-info-seeking",
+      "native_policy": [
+        0.087803595,
+        0.087803595,
+        0.64878565,
+        0.087803595,
+        0.043901775,
+        0.043901775
+      ],
+      "selected_action": 2,
+      "native_execution_share_s": 0.0028366093756631017,
+      "result_file": "rocksample/precise-info-seeking.json"
+    },
+    {
+      "environment": "rocksample",
+      "planning_method": "active-inference",
+      "native_policy": [
+        0.08780353,
+        0.08780353,
+        0.64878583,
+        0.08780353,
+        0.043901786,
+        0.043901786
+      ],
+      "selected_action": 2,
+      "native_execution_share_s": 0.0028366093756631017,
+      "result_file": "rocksample/active-inference.json"
+    },
+    {
+      "environment": "minigrid",
+      "planning_method": "loopy-vbp",
+      "native_policy": [
+        0.625,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.125,
+        0.0
+      ],
+      "selected_action": 0,
+      "native_execution_share_s": 0.07735091148060746,
+      "result_file": "minigrid/loopy-vbp.json"
+    },
+    {
+      "environment": "minigrid",
+      "planning_method": "loopy",
+      "native_policy": [
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715
+      ],
+      "selected_action": 0,
+      "native_execution_share_s": 0.07735091148060746,
+      "result_file": "minigrid/loopy.json"
+    },
+    {
+      "environment": "minigrid",
+      "planning_method": "region-extended",
+      "native_policy": [
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715
+      ],
+      "selected_action": 0,
+      "native_execution_share_s": 0.07735091148060746,
+      "result_file": "minigrid/region-extended.json"
+    },
+    {
+      "environment": "minigrid",
+      "planning_method": "dyn-channel",
+      "native_policy": [
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715
+      ],
+      "selected_action": 0,
+      "native_execution_share_s": 0.07735091148060746,
+      "result_file": "minigrid/dyn-channel.json"
+    },
+    {
+      "environment": "minigrid",
+      "planning_method": "nuijten",
+      "native_policy": [
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715
+      ],
+      "selected_action": 0,
+      "native_execution_share_s": 0.07735091148060746,
+      "result_file": "minigrid/nuijten.json"
+    },
+    {
+      "environment": "minigrid",
+      "planning_method": "vbp-channel",
+      "native_policy": [
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715
+      ],
+      "selected_action": 0,
+      "native_execution_share_s": 0.07735091148060746,
+      "result_file": "minigrid/vbp-channel.json"
+    },
+    {
+      "environment": "minigrid",
+      "planning_method": "precise-info-seeking",
+      "native_policy": [
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715
+      ],
+      "selected_action": 0,
+      "native_execution_share_s": 0.07735091148060746,
+      "result_file": "minigrid/precise-info-seeking.json"
+    },
+    {
+      "environment": "minigrid",
+      "planning_method": "active-inference",
+      "native_policy": [
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715
+      ],
+      "selected_action": 0,
+      "native_execution_share_s": 0.07735091148060746,
+      "result_file": "minigrid/active-inference.json"
+    }
+  ]
+}

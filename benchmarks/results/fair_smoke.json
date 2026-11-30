@@ -1,0 +1,1309 @@
+{
+  "schema_version": 2,
+  "recorded_at_utc": "2026-08-19T22:05:55.598934+00:00",
+  "planner": "loopy-bp-dense-terminal-goal",
+  "fixture_contract": {
+    "n_static": 2,
+    "n_actions": 4,
+    "horizon": 3,
+    "planning_iterations": 3,
+    "dtype": "Float32",
+    "transition_axes": [
+      "new",
+      "old",
+      "theta",
+      "action"
+    ],
+    "state_spaces": {
+      "small": 8,
+      "medium": 32,
+      "large": 64,
+      "xlarge": 128
+    }
+  },
+  "methodology": {
+    "same_fixture_and_policy_verified": true,
+    "independent_processes_per_backend_and_size": 2,
+    "warmup_iterations_per_process": 3,
+    "repeated_calls_are_in_process": true,
+    "confidence_interval": "deterministic percentile bootstrap 95% CI of process medians; 10000 resamples; seed 0",
+    "jax_jit_compilation_is_separate": true,
+    "mojo_aot_compilation_is_separate": true,
+    "cpu_protocol": "single-threaded Mojo loops; JAX CPU with BLAS threads=1 and XLA Eigen multithreading disabled",
+    "memory_metric": "complete process peak RSS plus runtime baseline and non-negative planner delta",
+    "mojo_baseline": "peak RSS of an independent no-op invocation of the same AOT binary",
+    "jax_baseline": "same-process RSS after JAX and planner import, before fixture allocation",
+    "mojo_latency": "std.benchmark mean per process with max_batch_size=1",
+    "jax_latency": "mean synchronous block_until_ready call per process"
+  },
+  "system": {
+    "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "processor": "arm",
+    "cpu_brand": "unknown",
+    "memory_bytes": "unknown"
+  },
+  "versions": {
+    "mojo": "Mojo 1.0.0b2 (2cf4d08a)",
+    "aif_mojo_git": "6ff83dc781a7f8349c8b399f2c0358a9af8e0dae",
+    "jax_oracle_git": "30ee6f0ebce32c6a430fa7c25f1c01390415a797"
+  },
+  "mojo_compile": {
+    "seconds": 1.820687083993107,
+    "peak_rss_bytes": 340885504
+  },
+  "fixtures": [
+    {
+      "name": "small",
+      "n_states": 8,
+      "results": [
+        {
+          "backend": "mojo-native",
+          "fixture": "small",
+          "n_states": 8,
+          "process_count": 2,
+          "compile_seconds_median": 1.820687083993107,
+          "compile_seconds_ci95": [
+            1.820687083993107,
+            1.820687083993107
+          ],
+          "warmup_seconds_median": 0.000504,
+          "latency_seconds_median": 0.00016542836368608555,
+          "latency_seconds_ci95": [
+            0.00016178278688524592,
+            0.00016907394048692515
+          ],
+          "throughput_calls_per_second_median": 6047.849664635469,
+          "throughput_calls_per_second_ci95": [
+            5914.57203351413,
+            6181.127295756807
+          ],
+          "runtime_peak_rss_bytes_median": 12484608,
+          "runtime_baseline_rss_bytes_median": 11902976,
+          "planner_incremental_rss_bytes_median": 581632,
+          "policy": [
+            0.35159013,
+            0.3118467,
+            0.22579332,
+            0.110769786
+          ],
+          "processes": [
+            {
+              "backend": "mojo-native",
+              "fixture": "small",
+              "n_states": 8,
+              "compile_seconds": null,
+              "first_execution_seconds": null,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.000567,
+              "measurement_iterations": 4436,
+              "measurement_duration_seconds": 0.750012,
+              "latency_mean_seconds": 0.00016907394048692515,
+              "latency_min_seconds": 0.000142,
+              "latency_max_seconds": 0.000336,
+              "throughput_calls_per_second": 5914.57203351413,
+              "runtime_baseline_rss_bytes": 11927552,
+              "runtime_peak_rss_bytes": 12484608,
+              "planner_incremental_rss_bytes": 557056,
+              "policy": [
+                0.35159013,
+                0.3118467,
+                0.22579332,
+                0.110769786
+              ]
+            },
+            {
+              "backend": "mojo-native",
+              "fixture": "small",
+              "n_states": 8,
+              "compile_seconds": null,
+              "first_execution_seconds": null,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.000441,
+              "measurement_iterations": 4636,
+              "measurement_duration_seconds": 0.750025,
+              "latency_mean_seconds": 0.00016178278688524592,
+              "latency_min_seconds": 0.000141,
+              "latency_max_seconds": 0.000384,
+              "throughput_calls_per_second": 6181.127295756807,
+              "runtime_baseline_rss_bytes": 11878400,
+              "runtime_peak_rss_bytes": 12484608,
+              "planner_incremental_rss_bytes": 606208,
+              "policy": [
+                0.35159013,
+                0.3118467,
+                0.22579332,
+                0.110769786
+              ]
+            }
+          ]
+        },
+        {
+          "backend": "jax-eager",
+          "fixture": "small",
+          "n_states": 8,
+          "process_count": 2,
+          "compile_seconds_median": 0.0,
+          "compile_seconds_ci95": [
+            0.0,
+            0.0
+          ],
+          "warmup_seconds_median": 0.09730222949292511,
+          "latency_seconds_median": 0.03344526048749685,
+          "latency_seconds_ci95": [
+            0.03194571356289089,
+            0.03494480741210282
+          ],
+          "throughput_calls_per_second_median": 29.959829546871013,
+          "throughput_calls_per_second_ci95": [
+            28.616554906342365,
+            31.303104187399665
+          ],
+          "runtime_peak_rss_bytes_median": 358129664,
+          "runtime_baseline_rss_bytes_median": 116236288,
+          "planner_incremental_rss_bytes_median": 241893376,
+          "policy": [
+            0.3515901267528534,
+            0.3118467926979065,
+            0.22579331696033478,
+            0.11076974868774414
+          ],
+          "processes": [
+            {
+              "backend": "jax-eager",
+              "fixture": "small",
+              "n_states": 8,
+              "compile_seconds": 0.0,
+              "first_execution_seconds": 1.6403884161263704,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.09701499994844198,
+              "measurement_iterations": 8,
+              "measurement_duration_seconds": 0.2555737919174135,
+              "latency_mean_seconds": 0.03194571356289089,
+              "latency_median_seconds": 0.03174837538972497,
+              "latency_min_seconds": 0.031470249872654676,
+              "latency_max_seconds": 0.03277195896953344,
+              "latency_p95_seconds": 0.03277195896953344,
+              "throughput_calls_per_second": 31.303104187399665,
+              "policy": [
+                0.3515901267528534,
+                0.3118467926979065,
+                0.22579331696033478,
+                0.11076974868774414
+              ],
+              "rss_bytes": {
+                "after_import": 116211712,
+                "after_fixture": 121683968,
+                "after_compile": 121683968,
+                "after_warmup": 357941248,
+                "after_measurement": 358088704
+              },
+              "versions": {
+                "python": "3.13.13",
+                "jax": "0.9.0",
+                "numpy": "2.4.2",
+                "platform": "cpu",
+                "x64": false
+              },
+              "runtime_baseline_rss_bytes": 116211712,
+              "runtime_peak_rss_bytes": 358137856,
+              "planner_incremental_rss_bytes": 241926144
+            },
+            {
+              "backend": "jax-eager",
+              "fixture": "small",
+              "n_states": 8,
+              "compile_seconds": 0.0,
+              "first_execution_seconds": 1.3566200421191752,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.09758945903740823,
+              "measurement_iterations": 8,
+              "measurement_duration_seconds": 0.27956841699779034,
+              "latency_mean_seconds": 0.03494480741210282,
+              "latency_median_seconds": 0.03222572954837233,
+              "latency_min_seconds": 0.030689583159983158,
+              "latency_max_seconds": 0.056308875093236566,
+              "latency_p95_seconds": 0.056308875093236566,
+              "throughput_calls_per_second": 28.616554906342365,
+              "policy": [
+                0.3515901267528534,
+                0.3118467926979065,
+                0.22579331696033478,
+                0.11076974868774414
+              ],
+              "rss_bytes": {
+                "after_import": 116260864,
+                "after_fixture": 121552896,
+                "after_compile": 121552896,
+                "after_warmup": 357826560,
+                "after_measurement": 358055936
+              },
+              "versions": {
+                "python": "3.13.13",
+                "jax": "0.9.0",
+                "numpy": "2.4.2",
+                "platform": "cpu",
+                "x64": false
+              },
+              "runtime_baseline_rss_bytes": 116260864,
+              "runtime_peak_rss_bytes": 358121472,
+              "planner_incremental_rss_bytes": 241860608
+            }
+          ]
+        },
+        {
+          "backend": "jax-jit",
+          "fixture": "small",
+          "n_states": 8,
+          "process_count": 2,
+          "compile_seconds_median": 0.13035881251562387,
+          "compile_seconds_ci95": [
+            0.12939012493006885,
+            0.13132750010117888
+          ],
+          "warmup_seconds_median": 0.00014783348888158798,
+          "latency_seconds_median": 4.022296453468969e-05,
+          "latency_seconds_ci95": [
+            3.987669930138987e-05,
+            4.056922976798951e-05
+          ],
+          "throughput_calls_per_second_median": 24863.262214384173,
+          "throughput_calls_per_second_ci95": [
+            24649.22320977939,
+            25077.301218988952
+          ],
+          "runtime_peak_rss_bytes_median": 226926592,
+          "runtime_baseline_rss_bytes_median": 116367360,
+          "planner_incremental_rss_bytes_median": 110559232,
+          "policy": [
+            0.3515901565551758,
+            0.3118467330932617,
+            0.22579337656497955,
+            0.11076974123716354
+          ],
+          "processes": [
+            {
+              "backend": "jax-jit",
+              "fixture": "small",
+              "n_states": 8,
+              "compile_seconds": 0.12939012493006885,
+              "first_execution_seconds": 0.0005312911234796047,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.00016312510706484318,
+              "measurement_iterations": 6135,
+              "measurement_duration_seconds": 0.25000791694037616,
+              "latency_mean_seconds": 4.056922976798951e-05,
+              "latency_median_seconds": 4.029087722301483e-05,
+              "latency_min_seconds": 2.9375078156590462e-05,
+              "latency_max_seconds": 6.208312697708607e-05,
+              "latency_p95_seconds": 4.712492227554321e-05,
+              "throughput_calls_per_second": 24649.22320977939,
+              "policy": [
+                0.3515901565551758,
+                0.3118467330932617,
+                0.22579337656497955,
+                0.11076974123716354
+              ],
+              "rss_bytes": {
+                "after_import": 116326400,
+                "after_fixture": 121683968,
+                "after_compile": 227639296,
+                "after_warmup": 227753984,
+                "after_measurement": 227966976
+              },
+              "versions": {
+                "python": "3.13.13",
+                "jax": "0.9.0",
+                "numpy": "2.4.2",
+                "platform": "cpu",
+                "x64": false
+              },
+              "runtime_baseline_rss_bytes": 116326400,
+              "runtime_peak_rss_bytes": 227966976,
+              "planner_incremental_rss_bytes": 111640576
+            },
+            {
+              "backend": "jax-jit",
+              "fixture": "small",
+              "n_states": 8,
+              "compile_seconds": 0.13132750010117888,
+              "first_execution_seconds": 0.000542790861800313,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.0001325418706983328,
+              "measurement_iterations": 6241,
+              "measurement_duration_seconds": 0.25002550007775426,
+              "latency_mean_seconds": 3.987669930138987e-05,
+              "latency_median_seconds": 3.929203376173973e-05,
+              "latency_min_seconds": 2.9207905754446983e-05,
+              "latency_max_seconds": 0.00025220797397196293,
+              "latency_p95_seconds": 4.8584071919322014e-05,
+              "throughput_calls_per_second": 25077.301218988952,
+              "policy": [
+                0.3515901565551758,
+                0.3118467330932617,
+                0.22579337656497955,
+                0.11076974123716354
+              ],
+              "rss_bytes": {
+                "after_import": 116408320,
+                "after_fixture": 121716736,
+                "after_compile": 225492992,
+                "after_warmup": 225607680,
+                "after_measurement": 225886208
+              },
+              "versions": {
+                "python": "3.13.13",
+                "jax": "0.9.0",
+                "numpy": "2.4.2",
+                "platform": "cpu",
+                "x64": false
+              },
+              "runtime_baseline_rss_bytes": 116408320,
+              "runtime_peak_rss_bytes": 225886208,
+              "planner_incremental_rss_bytes": 109477888
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "medium",
+      "n_states": 32,
+      "results": [
+        {
+          "backend": "mojo-native",
+          "fixture": "medium",
+          "n_states": 32,
+          "process_count": 2,
+          "compile_seconds_median": 1.820687083993107,
+          "compile_seconds_ci95": [
+            1.820687083993107,
+            1.820687083993107
+          ],
+          "warmup_seconds_median": 0.006834,
+          "latency_seconds_median": 0.0023973094840744886,
+          "latency_seconds_ci95": [
+            0.002370302839116719,
+            0.002424316129032258
+          ],
+          "throughput_calls_per_second_median": 417.1872392526773,
+          "throughput_calls_per_second_ci95": [
+            412.48745905064015,
+            421.8870194547144
+          ],
+          "runtime_peak_rss_bytes_median": 12296192,
+          "runtime_baseline_rss_bytes_median": 11902976,
+          "planner_incremental_rss_bytes_median": 393216,
+          "policy": [
+            0.32687467,
+            0.29999998,
+            0.23656265,
+            0.13656267
+          ],
+          "processes": [
+            {
+              "backend": "mojo-native",
+              "fixture": "medium",
+              "n_states": 32,
+              "compile_seconds": null,
+              "first_execution_seconds": null,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.006699,
+              "measurement_iterations": 317,
+              "measurement_duration_seconds": 0.751386,
+              "latency_mean_seconds": 0.002370302839116719,
+              "latency_min_seconds": 0.002218,
+              "latency_max_seconds": 0.007854,
+              "throughput_calls_per_second": 421.8870194547144,
+              "runtime_baseline_rss_bytes": 11927552,
+              "runtime_peak_rss_bytes": 12304384,
+              "planner_incremental_rss_bytes": 376832,
+              "policy": [
+                0.32687467,
+                0.29999998,
+                0.23656265,
+                0.13656267
+              ]
+            },
+            {
+              "backend": "mojo-native",
+              "fixture": "medium",
+              "n_states": 32,
+              "compile_seconds": null,
+              "first_execution_seconds": null,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.006969,
+              "measurement_iterations": 310,
+              "measurement_duration_seconds": 0.751538,
+              "latency_mean_seconds": 0.002424316129032258,
+              "latency_min_seconds": 0.002298,
+              "latency_max_seconds": 0.003243,
+              "throughput_calls_per_second": 412.48745905064015,
+              "runtime_baseline_rss_bytes": 11878400,
+              "runtime_peak_rss_bytes": 12288000,
+              "planner_incremental_rss_bytes": 409600,
+              "policy": [
+                0.32687467,
+                0.29999998,
+                0.23656265,
+                0.13656267
+              ]
+            }
+          ]
+        },
+        {
+          "backend": "jax-eager",
+          "fixture": "medium",
+          "n_states": 32,
+          "process_count": 2,
+          "compile_seconds_median": 0.0,
+          "compile_seconds_ci95": [
+            0.0,
+            0.0
+          ],
+          "warmup_seconds_median": 0.10126135393511504,
+          "latency_seconds_median": 0.035517119054150365,
+          "latency_seconds_ci95": [
+            0.0342207916546613,
+            0.03681344645363944
+          ],
+          "throughput_calls_per_second_median": 28.192994143320938,
+          "throughput_calls_per_second_ci95": [
+            27.163987519053336,
+            29.22200076758854
+          ],
+          "runtime_peak_rss_bytes_median": 359997440,
+          "runtime_baseline_rss_bytes_median": 116375552,
+          "planner_incremental_rss_bytes_median": 243621888,
+          "policy": [
+            0.32687464356422424,
+            0.3000001013278961,
+            0.23656262457370758,
+            0.13656266033649445
+          ],
+          "processes": [
+            {
+              "backend": "jax-eager",
+              "fixture": "medium",
+              "n_states": 32,
+              "compile_seconds": 0.0,
+              "first_execution_seconds": 1.7616012499202043,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.10174008295871317,
+              "measurement_iterations": 8,
+              "measurement_duration_seconds": 0.27377829095348716,
+              "latency_mean_seconds": 0.0342207916546613,
+              "latency_median_seconds": 0.03373222902882844,
+              "latency_min_seconds": 0.033026458928361535,
+              "latency_max_seconds": 0.0363496660720557,
+              "latency_p95_seconds": 0.0363496660720557,
+              "throughput_calls_per_second": 29.22200076758854,
+              "policy": [
+                0.32687464356422424,
+                0.3000001013278961,
+                0.23656262457370758,
+                0.13656266033649445
+              ],
+              "rss_bytes": {
+                "after_import": 116359168,
+                "after_fixture": 121749504,
+                "after_compile": 121749504,
+                "after_warmup": 360448000,
+                "after_measurement": 360579072
+              },
+              "versions": {
+                "python": "3.13.13",
+                "jax": "0.9.0",
+                "numpy": "2.4.2",
+                "platform": "cpu",
+                "x64": false
+              },
+              "runtime_baseline_rss_bytes": 116359168,
+              "runtime_peak_rss_bytes": 360628224,
+              "planner_incremental_rss_bytes": 244269056
+            },
+            {
+              "backend": "jax-eager",
+              "fixture": "medium",
+              "n_states": 32,
+              "compile_seconds": 0.0,
+              "first_execution_seconds": 1.5951577920932323,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.1007826249115169,
+              "measurement_iterations": 7,
+              "measurement_duration_seconds": 0.2577055830042809,
+              "latency_mean_seconds": 0.03681344645363944,
+              "latency_median_seconds": 0.0357254589907825,
+              "latency_min_seconds": 0.033251916989684105,
+              "latency_max_seconds": 0.044366708025336266,
+              "latency_p95_seconds": 0.044366708025336266,
+              "throughput_calls_per_second": 27.163987519053336,
+              "policy": [
+                0.32687464356422424,
+                0.3000001013278961,
+                0.23656262457370758,
+                0.13656266033649445
+              ],
+              "rss_bytes": {
+                "after_import": 116391936,
+                "after_fixture": 121716736,
+                "after_compile": 121716736,
+                "after_warmup": 358989824,
+                "after_measurement": 359301120
+              },
+              "versions": {
+                "python": "3.13.13",
+                "jax": "0.9.0",
+                "numpy": "2.4.2",
+                "platform": "cpu",
+                "x64": false
+              },
+              "runtime_baseline_rss_bytes": 116391936,
+              "runtime_peak_rss_bytes": 359366656,
+              "planner_incremental_rss_bytes": 242974720
+            }
+          ]
+        },
+        {
+          "backend": "jax-jit",
+          "fixture": "medium",
+          "n_states": 32,
+          "process_count": 2,
+          "compile_seconds_median": 0.20523264550138265,
+          "compile_seconds_ci95": [
+            0.20027329097501934,
+            0.21019200002774596
+          ],
+          "warmup_seconds_median": 0.0010850420221686363,
+          "latency_seconds_median": 0.0003956139309927041,
+          "latency_seconds_ci95": [
+            0.0003449435798643992,
+            0.00044628428212100903
+          ],
+          "throughput_calls_per_second_median": 2569.8745207379743,
+          "throughput_calls_per_second_ci95": [
+            2240.724220103392,
+            2899.0248213725563
+          ],
+          "runtime_peak_rss_bytes_median": 244056064,
+          "runtime_baseline_rss_bytes_median": 116449280,
+          "planner_incremental_rss_bytes_median": 127606784,
+          "policy": [
+            0.32687458395957947,
+            0.30000004172325134,
+            0.23656269907951355,
+            0.13656263053417206
+          ],
+          "processes": [
+            {
+              "backend": "jax-jit",
+              "fixture": "medium",
+              "n_states": 32,
+              "compile_seconds": 0.21019200002774596,
+              "first_execution_seconds": 0.0014800000935792923,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.000907959183678031,
+              "measurement_iterations": 560,
+              "measurement_duration_seconds": 0.2500429169740528,
+              "latency_mean_seconds": 0.00044628428212100903,
+              "latency_median_seconds": 0.00046641717199236155,
+              "latency_min_seconds": 0.0002829160075634718,
+              "latency_max_seconds": 0.0007952090818434954,
+              "latency_p95_seconds": 0.0006210410501807928,
+              "throughput_calls_per_second": 2240.724220103392,
+              "policy": [
+                0.32687458395957947,
+                0.30000004172325134,
+                0.23656269907951355,
+                0.13656263053417206
+              ],
+              "rss_bytes": {
+                "after_import": 116490240,
+                "after_fixture": 121782272,
+                "after_compile": 244318208,
+                "after_warmup": 244482048,
+                "after_measurement": 244596736
+              },
+              "versions": {
+                "python": "3.13.13",
+                "jax": "0.9.0",
+                "numpy": "2.4.2",
+                "platform": "cpu",
+                "x64": false
+              },
+              "runtime_baseline_rss_bytes": 116490240,
+              "runtime_peak_rss_bytes": 244596736,
+              "planner_incremental_rss_bytes": 128106496
+            },
+            {
+              "backend": "jax-jit",
+              "fixture": "medium",
+              "n_states": 32,
+              "compile_seconds": 0.20027329097501934,
+              "first_execution_seconds": 0.0011327080428600311,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.0012621248606592417,
+              "measurement_iterations": 725,
+              "measurement_duration_seconds": 0.2503106251824647,
+              "latency_mean_seconds": 0.0003449435798643992,
+              "latency_median_seconds": 0.00032770796678960323,
+              "latency_min_seconds": 0.0002922499552369118,
+              "latency_max_seconds": 0.0007073339074850082,
+              "latency_p95_seconds": 0.0004283331800252199,
+              "throughput_calls_per_second": 2899.0248213725563,
+              "policy": [
+                0.32687458395957947,
+                0.30000004172325134,
+                0.23656269907951355,
+                0.13656263053417206
+              ],
+              "rss_bytes": {
+                "after_import": 116408320,
+                "after_fixture": 121782272,
+                "after_compile": 243335168,
+                "after_warmup": 243499008,
+                "after_measurement": 243499008
+              },
+              "versions": {
+                "python": "3.13.13",
+                "jax": "0.9.0",
+                "numpy": "2.4.2",
+                "platform": "cpu",
+                "x64": false
+              },
+              "runtime_baseline_rss_bytes": 116408320,
+              "runtime_peak_rss_bytes": 243515392,
+              "planner_incremental_rss_bytes": 127107072
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "large",
+      "n_states": 64,
+      "results": [
+        {
+          "backend": "mojo-native",
+          "fixture": "large",
+          "n_states": 64,
+          "process_count": 2,
+          "compile_seconds_median": 1.820687083993107,
+          "compile_seconds_ci95": [
+            1.820687083993107,
+            1.820687083993107
+          ],
+          "warmup_seconds_median": 0.0280855,
+          "latency_seconds_median": 0.00923591583860283,
+          "latency_seconds_ci95": [
+            0.009194634146341463,
+            0.009277197530864197
+          ],
+          "throughput_calls_per_second_median": 108.27512896548149,
+          "throughput_calls_per_second_ci95": [
+            107.79117256834427,
+            108.7590853626187
+          ],
+          "runtime_peak_rss_bytes_median": 12607488,
+          "runtime_baseline_rss_bytes_median": 11902976,
+          "planner_incremental_rss_bytes_median": 704512,
+          "policy": [
+            0.3268747,
+            0.3,
+            0.23656267,
+            0.13656263
+          ],
+          "processes": [
+            {
+              "backend": "mojo-native",
+              "fixture": "large",
+              "n_states": 64,
+              "compile_seconds": null,
+              "first_execution_seconds": null,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.027737,
+              "measurement_iterations": 82,
+              "measurement_duration_seconds": 0.75396,
+              "latency_mean_seconds": 0.009194634146341463,
+              "latency_min_seconds": 0.008723,
+              "latency_max_seconds": 0.009749,
+              "throughput_calls_per_second": 108.7590853626187,
+              "runtime_baseline_rss_bytes": 11927552,
+              "runtime_peak_rss_bytes": 12599296,
+              "planner_incremental_rss_bytes": 671744,
+              "policy": [
+                0.3268747,
+                0.3,
+                0.23656267,
+                0.13656263
+              ]
+            },
+            {
+              "backend": "mojo-native",
+              "fixture": "large",
+              "n_states": 64,
+              "compile_seconds": null,
+              "first_execution_seconds": null,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.028434,
+              "measurement_iterations": 81,
+              "measurement_duration_seconds": 0.751453,
+              "latency_mean_seconds": 0.009277197530864197,
+              "latency_min_seconds": 0.008781,
+              "latency_max_seconds": 0.01032,
+              "throughput_calls_per_second": 107.79117256834427,
+              "runtime_baseline_rss_bytes": 11878400,
+              "runtime_peak_rss_bytes": 12615680,
+              "planner_incremental_rss_bytes": 737280,
+              "policy": [
+                0.3268747,
+                0.3,
+                0.23656267,
+                0.13656263
+              ]
+            }
+          ]
+        },
+        {
+          "backend": "jax-eager",
+          "fixture": "large",
+          "n_states": 64,
+          "process_count": 2,
+          "compile_seconds_median": 0.0,
+          "compile_seconds_ci95": [
+            0.0,
+            0.0
+          ],
+          "warmup_seconds_median": 0.10108033358119428,
+          "latency_seconds_median": 0.0342260103643639,
+          "latency_seconds_ci95": [
+            0.03359439561609179,
+            0.034857625112636015
+          ],
+          "throughput_calls_per_second_median": 29.227498737438516,
+          "throughput_calls_per_second_ci95": [
+            28.688127684220703,
+            29.766869790656326
+          ],
+          "runtime_peak_rss_bytes_median": 344219648,
+          "runtime_baseline_rss_bytes_median": 116424704,
+          "planner_incremental_rss_bytes_median": 227794944,
+          "policy": [
+            0.32687467336654663,
+            0.29999998211860657,
+            0.23656265437602997,
+            0.13656267523765564
+          ],
+          "processes": [
+            {
+              "backend": "jax-eager",
+              "fixture": "large",
+              "n_states": 64,
+              "compile_seconds": 0.0,
+              "first_execution_seconds": 1.848584874998778,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.10016104206442833,
+              "measurement_iterations": 8,
+              "measurement_duration_seconds": 0.26876741694286466,
+              "latency_mean_seconds": 0.03359439561609179,
+              "latency_median_seconds": 0.03338370844721794,
+              "latency_min_seconds": 0.033064124872907996,
+              "latency_max_seconds": 0.03441358311101794,
+              "latency_p95_seconds": 0.03441358311101794,
+              "throughput_calls_per_second": 29.766869790656326,
+              "policy": [
+                0.32687467336654663,
+                0.29999998211860657,
+                0.23656265437602997,
+                0.13656267523765564
+              ],
+              "rss_bytes": {
+                "after_import": 116457472,
+                "after_fixture": 121880576,
+                "after_compile": 121880576,
+                "after_warmup": 273989632,
+                "after_measurement": 256245760
+              },
+              "versions": {
+                "python": "3.13.13",
+                "jax": "0.9.0",
+                "numpy": "2.4.2",
+                "platform": "cpu",
+                "x64": false
+              },
+              "runtime_baseline_rss_bytes": 116457472,
+              "runtime_peak_rss_bytes": 348946432,
+              "planner_incremental_rss_bytes": 232488960
+            },
+            {
+              "backend": "jax-eager",
+              "fixture": "large",
+              "n_states": 64,
+              "compile_seconds": 0.0,
+              "first_execution_seconds": 2.1332722092047334,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.10199962509796023,
+              "measurement_iterations": 8,
+              "measurement_duration_seconds": 0.27887774980627,
+              "latency_mean_seconds": 0.034857625112636015,
+              "latency_median_seconds": 0.034723500022664666,
+              "latency_min_seconds": 0.03347100014798343,
+              "latency_max_seconds": 0.03695187484845519,
+              "latency_p95_seconds": 0.03695187484845519,
+              "throughput_calls_per_second": 28.688127684220703,
+              "policy": [
+                0.32687467336654663,
+                0.29999998211860657,
+                0.23656265437602997,
+                0.13656267523765564
+              ],
+              "rss_bytes": {
+                "after_import": 116391936,
+                "after_fixture": 121880576,
+                "after_compile": 121880576,
+                "after_warmup": 279642112,
+                "after_measurement": 257900544
+              },
+              "versions": {
+                "python": "3.13.13",
+                "jax": "0.9.0",
+                "numpy": "2.4.2",
+                "platform": "cpu",
+                "x64": false
+              },
+              "runtime_baseline_rss_bytes": 116391936,
+              "runtime_peak_rss_bytes": 339492864,
+              "planner_incremental_rss_bytes": 223100928
+            }
+          ]
+        },
+        {
+          "backend": "jax-jit",
+          "fixture": "large",
+          "n_states": 64,
+          "process_count": 2,
+          "compile_seconds_median": 0.1879742705496028,
+          "compile_seconds_ci95": [
+            0.18328016600571573,
+            0.19266837509348989
+          ],
+          "warmup_seconds_median": 0.005559541401453316,
+          "latency_seconds_median": 0.0019267648904270004,
+          "latency_seconds_ci95": [
+            0.0018897966474742817,
+            0.0019637331333797192
+          ],
+          "throughput_calls_per_second_median": 519.1958134892968,
+          "throughput_calls_per_second_ci95": [
+            509.2341637475615,
+            529.1574632310321
+          ],
+          "runtime_peak_rss_bytes_median": 237821952,
+          "runtime_baseline_rss_bytes_median": 116162560,
+          "planner_incremental_rss_bytes_median": 121659392,
+          "policy": [
+            0.32687467336654663,
+            0.29999998211860657,
+            0.23656265437602997,
+            0.13656267523765564
+          ],
+          "processes": [
+            {
+              "backend": "jax-jit",
+              "fixture": "large",
+              "n_states": 64,
+              "compile_seconds": 0.19266837509348989,
+              "first_execution_seconds": 0.002486166777089238,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.005519332829862833,
+              "measurement_iterations": 133,
+              "measurement_duration_seconds": 0.25140891689807177,
+              "latency_mean_seconds": 0.0018897966474742817,
+              "latency_median_seconds": 0.0018276250921189785,
+              "latency_min_seconds": 0.0017761657945811749,
+              "latency_max_seconds": 0.004242290975525975,
+              "latency_p95_seconds": 0.0021659168414771557,
+              "throughput_calls_per_second": 529.1574632310321,
+              "policy": [
+                0.32687467336654663,
+                0.29999998211860657,
+                0.23656265437602997,
+                0.13656267523765564
+              ],
+              "rss_bytes": {
+                "after_import": 115982336,
+                "after_fixture": 121389056,
+                "after_compile": 236437504,
+                "after_warmup": 236601344,
+                "after_measurement": 227115008
+              },
+              "versions": {
+                "python": "3.13.13",
+                "jax": "0.9.0",
+                "numpy": "2.4.2",
+                "platform": "cpu",
+                "x64": false
+              },
+              "runtime_baseline_rss_bytes": 115982336,
+              "runtime_peak_rss_bytes": 236617728,
+              "planner_incremental_rss_bytes": 120635392
+            },
+            {
+              "backend": "jax-jit",
+              "fixture": "large",
+              "n_states": 64,
+              "compile_seconds": 0.18328016600571573,
+              "first_execution_seconds": 0.002629583002999425,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.005599749973043799,
+              "measurement_iterations": 128,
+              "measurement_duration_seconds": 0.2514700419269502,
+              "latency_mean_seconds": 0.0019637331333797192,
+              "latency_median_seconds": 0.0018767289584502578,
+              "latency_min_seconds": 0.00180275016464293,
+              "latency_max_seconds": 0.005151709076017141,
+              "latency_p95_seconds": 0.0023815829772502184,
+              "throughput_calls_per_second": 509.2341637475615,
+              "policy": [
+                0.32687467336654663,
+                0.29999998211860657,
+                0.23656265437602997,
+                0.13656267523765564
+              ],
+              "rss_bytes": {
+                "after_import": 116342784,
+                "after_fixture": 121765888,
+                "after_compile": 238845952,
+                "after_warmup": 239009792,
+                "after_measurement": 239026176
+              },
+              "versions": {
+                "python": "3.13.13",
+                "jax": "0.9.0",
+                "numpy": "2.4.2",
+                "platform": "cpu",
+                "x64": false
+              },
+              "runtime_baseline_rss_bytes": 116342784,
+              "runtime_peak_rss_bytes": 239026176,
+              "planner_incremental_rss_bytes": 122683392
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "xlarge",
+      "n_states": 128,
+      "results": [
+        {
+          "backend": "mojo-native",
+          "fixture": "xlarge",
+          "n_states": 128,
+          "process_count": 2,
+          "compile_seconds_median": 1.820687083993107,
+          "compile_seconds_ci95": [
+            1.820687083993107,
+            1.820687083993107
+          ],
+          "warmup_seconds_median": 0.1143465,
+          "latency_seconds_median": 0.039094026315789475,
+          "latency_seconds_ci95": [
+            0.038515,
+            0.03967305263157895
+          ],
+          "throughput_calls_per_second_median": 25.584968131197137,
+          "throughput_calls_per_second_ci95": [
+            25.20602609752344,
+            25.96391016487083
+          ],
+          "runtime_peak_rss_bytes_median": 14123008,
+          "runtime_baseline_rss_bytes_median": 11902976,
+          "planner_incremental_rss_bytes_median": 2220032,
+          "policy": [
+            0.32687464,
+            0.29999992,
+            0.23656273,
+            0.13656266
+          ],
+          "processes": [
+            {
+              "backend": "mojo-native",
+              "fixture": "xlarge",
+              "n_states": 128,
+              "compile_seconds": null,
+              "first_execution_seconds": null,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.115165,
+              "measurement_iterations": 19,
+              "measurement_duration_seconds": 0.753788,
+              "latency_mean_seconds": 0.03967305263157895,
+              "latency_min_seconds": 0.036708,
+              "latency_max_seconds": 0.045962,
+              "throughput_calls_per_second": 25.20602609752344,
+              "runtime_baseline_rss_bytes": 11927552,
+              "runtime_peak_rss_bytes": 14123008,
+              "planner_incremental_rss_bytes": 2195456,
+              "policy": [
+                0.32687464,
+                0.29999992,
+                0.23656273,
+                0.13656266
+              ]
+            },
+            {
+              "backend": "mojo-native",
+              "fixture": "xlarge",
+              "n_states": 128,
+              "compile_seconds": null,
+              "first_execution_seconds": null,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.113528,
+              "measurement_iterations": 20,
+              "measurement_duration_seconds": 0.7703,
+              "latency_mean_seconds": 0.038515,
+              "latency_min_seconds": 0.036868,
+              "latency_max_seconds": 0.041709,
+              "throughput_calls_per_second": 25.96391016487083,
+              "runtime_baseline_rss_bytes": 11878400,
+              "runtime_peak_rss_bytes": 14123008,
+              "planner_incremental_rss_bytes": 2244608,
+              "policy": [
+                0.32687464,
+                0.29999992,
+                0.23656273,
+                0.13656266
+              ]
+            }
+          ]
+        },
+        {
+          "backend": "jax-eager",
+          "fixture": "xlarge",
+          "n_states": 128,
+          "process_count": 2,
+          "compile_seconds_median": 0.0,
+          "compile_seconds_ci95": [
+            0.0,
+            0.0
+          ],
+          "warmup_seconds_median": 0.12484987499192357,
+          "latency_seconds_median": 0.03802980060156967,
+          "latency_seconds_ci95": [
+            0.0360508751722851,
+            0.040008726030854244
+          ],
+          "throughput_calls_per_second_median": 26.36656253070529,
+          "throughput_calls_per_second_ci95": [
+            24.994547420200586,
+            27.738577641209996
+          ],
+          "runtime_peak_rss_bytes_median": 351240192,
+          "runtime_baseline_rss_bytes_median": 112582656,
+          "planner_incremental_rss_bytes_median": 238657536,
+          "policy": [
+            0.3268747925758362,
+            0.30000007152557373,
+            0.2365626096725464,
+            0.13656258583068848
+          ],
+          "processes": [
+            {
+              "backend": "jax-eager",
+              "fixture": "xlarge",
+              "n_states": 128,
+              "compile_seconds": 0.0,
+              "first_execution_seconds": 2.060339624993503,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.13644816703163087,
+              "measurement_iterations": 7,
+              "measurement_duration_seconds": 0.2800815000664443,
+              "latency_mean_seconds": 0.040008726030854244,
+              "latency_median_seconds": 0.04146883310750127,
+              "latency_min_seconds": 0.03452916699461639,
+              "latency_max_seconds": 0.04425933305174112,
+              "latency_p95_seconds": 0.04425933305174112,
+              "throughput_calls_per_second": 24.994547420200586,
+              "policy": [
+                0.3268747925758362,
+                0.30000007152557373,
+                0.2365626096725464,
+                0.13656258583068848
+              ],
+              "rss_bytes": {
+                "after_import": 108806144,
+                "after_fixture": 114425856,
+                "after_compile": 114425856,
+                "after_warmup": 235028480,
+                "after_measurement": 225837056
+              },
+              "versions": {
+                "python": "3.13.13",
+                "jax": "0.9.0",
+                "numpy": "2.4.2",
+                "platform": "cpu",
+                "x64": false
+              },
+              "runtime_baseline_rss_bytes": 108806144,
+              "runtime_peak_rss_bytes": 348405760,
+              "planner_incremental_rss_bytes": 239599616
+            },
+            {
+              "backend": "jax-eager",
+              "fixture": "xlarge",
+              "n_states": 128,
+              "compile_seconds": 0.0,
+              "first_execution_seconds": 1.8924523750320077,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.11325158295221627,
+              "measurement_iterations": 7,
+              "measurement_duration_seconds": 0.25236795796081424,
+              "latency_mean_seconds": 0.0360508751722851,
+              "latency_median_seconds": 0.03382720914669335,
+              "latency_min_seconds": 0.033087499905377626,
+              "latency_max_seconds": 0.04135975008830428,
+              "latency_p95_seconds": 0.04135975008830428,
+              "throughput_calls_per_second": 27.738577641209996,
+              "policy": [
+                0.3268747925758362,
+                0.30000007152557373,
+                0.2365626096725464,
+                0.13656258583068848
+              ],
+              "rss_bytes": {
+                "after_import": 116359168,
+                "after_fixture": 121520128,
+                "after_compile": 121520128,
+                "after_warmup": 266862592,
+                "after_measurement": 267075584
+              },
+              "versions": {
+                "python": "3.13.13",
+                "jax": "0.9.0",
+                "numpy": "2.4.2",
+                "platform": "cpu",
+                "x64": false
+              },
+              "runtime_baseline_rss_bytes": 116359168,
+              "runtime_peak_rss_bytes": 354074624,
+              "planner_incremental_rss_bytes": 237715456
+            }
+          ]
+        },
+        {
+          "backend": "jax-jit",
+          "fixture": "xlarge",
+          "n_states": 128,
+          "process_count": 2,
+          "compile_seconds_median": 0.2523195000831038,
+          "compile_seconds_ci95": [
+            0.24037675000727177,
+            0.2642622501589358
+          ],
+          "warmup_seconds_median": 0.010074645979329944,
+          "latency_seconds_median": 0.003383724115019225,
+          "latency_seconds_ci95": [
+            0.003232292744378822,
+            0.003535155485659628
+          ],
+          "throughput_calls_per_second_median": 296.1254537269584,
+          "throughput_calls_per_second_ci95": [
+            282.87298933710383,
+            309.377918116813
+          ],
+          "runtime_peak_rss_bytes_median": 232726528,
+          "runtime_baseline_rss_bytes_median": 116244480,
+          "planner_incremental_rss_bytes_median": 116482048,
+          "policy": [
+            0.3268747925758362,
+            0.30000007152557373,
+            0.2365626096725464,
+            0.13656258583068848
+          ],
+          "processes": [
+            {
+              "backend": "jax-jit",
+              "fixture": "xlarge",
+              "n_states": 128,
+              "compile_seconds": 0.2642622501589358,
+              "first_execution_seconds": 0.00395041611045599,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.009737791959196329,
+              "measurement_iterations": 78,
+              "measurement_duration_seconds": 0.2521413341164589,
+              "latency_mean_seconds": 0.003232292744378822,
+              "latency_median_seconds": 0.0032231040531769395,
+              "latency_min_seconds": 0.0031894580461084843,
+              "latency_max_seconds": 0.003388291923329234,
+              "latency_p95_seconds": 0.0032861249055713415,
+              "throughput_calls_per_second": 309.377918116813,
+              "policy": [
+                0.3268747925758362,
+                0.30000007152557373,
+                0.2365626096725464,
+                0.13656258583068848
+              ],
+              "rss_bytes": {
+                "after_import": 116391936,
+                "after_fixture": 121569280,
+                "after_compile": 226803712,
+                "after_warmup": 229654528,
+                "after_measurement": 229703680
+              },
+              "versions": {
+                "python": "3.13.13",
+                "jax": "0.9.0",
+                "numpy": "2.4.2",
+                "platform": "cpu",
+                "x64": false
+              },
+              "runtime_baseline_rss_bytes": 116391936,
+              "runtime_peak_rss_bytes": 238944256,
+              "planner_incremental_rss_bytes": 122552320
+            },
+            {
+              "backend": "jax-jit",
+              "fixture": "xlarge",
+              "n_states": 128,
+              "compile_seconds": 0.24037675000727177,
+              "first_execution_seconds": 0.004818374989554286,
+              "warmup_iterations": 3,
+              "warmup_seconds": 0.010411499999463558,
+              "measurement_iterations": 71,
+              "measurement_duration_seconds": 0.2510781669989228,
+              "latency_mean_seconds": 0.003535155485659628,
+              "latency_median_seconds": 0.003466583089902997,
+              "latency_min_seconds": 0.0031365840695798397,
+              "latency_max_seconds": 0.004432624904438853,
+              "latency_p95_seconds": 0.0041388331446796656,
+              "throughput_calls_per_second": 282.87298933710383,
+              "policy": [
+                0.3268747925758362,
+                0.30000007152557373,
+                0.2365626096725464,
+                0.13656258583068848
+              ],
+              "rss_bytes": {
+                "after_import": 116097024,
+                "after_fixture": 121454592,
+                "after_compile": 183402496,
+                "after_warmup": 191676416,
+                "after_measurement": 159285248
+              },
+              "versions": {
+                "python": "3.13.13",
+                "jax": "0.9.0",
+                "numpy": "2.4.2",
+                "platform": "cpu",
+                "x64": false
+              },
+              "runtime_baseline_rss_bytes": 116097024,
+              "runtime_peak_rss_bytes": 226508800,
+              "planner_incremental_rss_bytes": 110411776
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
