@@ -1,0 +1,368 @@
+{
+  "mode": "smoke",
+  "criterion": 0.0001,
+  "maximum_iterations": 2,
+  "runs": [
+    {
+      "environment": "frozen-lake",
+      "method": "bp",
+      "seed": 0,
+      "initial_damping": 1.0,
+      "converged": false,
+      "iterations": 2,
+      "final_residual": 0.039123535,
+      "final_damping": 1.0,
+      "adaptive_damping": false,
+      "action_distribution": [
+        0.11576827,
+        0.4178369,
+        0.34107798,
+        0.11576827,
+        0.009548459
+      ],
+      "elapsed_s": 0.5985463748220354
+    },
+    {
+      "environment": "frozen-lake",
+      "method": "vbp",
+      "seed": 0,
+      "initial_damping": 0.25,
+      "converged": false,
+      "iterations": 2,
+      "final_residual": 0.76844716,
+      "final_damping": 0.25,
+      "adaptive_damping": false,
+      "action_distribution": [
+        0.10198406,
+        0.44804785,
+        0.34331143,
+        0.10198406,
+        0.0046726163
+      ],
+      "elapsed_s": 0.15494149993173778
+    },
+    {
+      "environment": "frozen-lake",
+      "method": "vbp",
+      "seed": 0,
+      "initial_damping": 0.4,
+      "converged": false,
+      "iterations": 2,
+      "final_residual": 1.3421881,
+      "final_damping": 0.4,
+      "adaptive_damping": false,
+      "action_distribution": [
+        0.09084807,
+        0.46731612,
+        0.34810218,
+        0.09084807,
+        0.0028855407
+      ],
+      "elapsed_s": 0.15121483313851058
+    },
+    {
+      "environment": "frozen-lake",
+      "method": "vbp",
+      "seed": 0,
+      "initial_damping": 0.5,
+      "converged": false,
+      "iterations": 2,
+      "final_residual": 1.7583072,
+      "final_damping": 0.5,
+      "adaptive_damping": false,
+      "action_distribution": [
+        0.083665214,
+        0.47985384,
+        0.35073662,
+        0.083665214,
+        0.0020791336
+      ],
+      "elapsed_s": 0.15015449980273843
+    },
+    {
+      "environment": "frozen-lake",
+      "method": "vbp",
+      "seed": 0,
+      "initial_damping": 0.6,
+      "converged": false,
+      "iterations": 2,
+      "final_residual": 2.187478,
+      "final_damping": 0.6,
+      "adaptive_damping": false,
+      "action_distribution": [
+        0.07676022,
+        0.49205616,
+        0.35293204,
+        0.07676022,
+        0.0014913856
+      ],
+      "elapsed_s": 0.15602350002154708
+    },
+    {
+      "environment": "frozen-lake",
+      "method": "vbp",
+      "seed": 0,
+      "initial_damping": 0.75,
+      "converged": false,
+      "iterations": 2,
+      "final_residual": 2.8430283,
+      "final_damping": 0.75,
+      "adaptive_damping": false,
+      "action_distribution": [
+        0.06703074,
+        0.5096263,
+        0.35541296,
+        0.06703074,
+        0.0008993422
+      ],
+      "elapsed_s": 0.15336995804682374
+    },
+    {
+      "environment": "frozen-lake",
+      "method": "vbp",
+      "seed": 0,
+      "initial_damping": 0.9,
+      "converged": false,
+      "iterations": 2,
+      "final_residual": 3.5464454,
+      "final_damping": 0.9,
+      "adaptive_damping": false,
+      "action_distribution": [
+        0.058138594,
+        0.5262415,
+        0.3569432,
+        0.058138594,
+        0.0005380927
+      ],
+      "elapsed_s": 0.14982250006869435
+    },
+    {
+      "environment": "frozen-lake",
+      "method": "rm-mp",
+      "seed": 0,
+      "initial_damping": 0.25,
+      "converged": false,
+      "iterations": 2,
+      "final_residual": 437500050000.0,
+      "final_damping": 0.25,
+      "adaptive_damping": false,
+      "action_distribution": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "elapsed_s": 0.1569876668509096
+    },
+    {
+      "environment": "frozen-lake",
+      "method": "rm-mp",
+      "seed": 0,
+      "initial_damping": 0.4,
+      "converged": false,
+      "iterations": 2,
+      "final_residual": 799999900000.0,
+      "final_damping": 0.4,
+      "adaptive_damping": false,
+      "action_distribution": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "elapsed_s": 0.16001199977472425
+    },
+    {
+      "environment": "frozen-lake",
+      "method": "rm-mp",
+      "seed": 0,
+      "initial_damping": 0.5,
+      "converged": false,
+      "iterations": 2,
+      "final_residual": 500000000000.0,
+      "final_damping": 0.5,
+      "adaptive_damping": false,
+      "action_distribution": [
+        0.1177968,
+        0.40742907,
+        0.3556155,
+        0.1177968,
+        0.0013617743
+      ],
+      "elapsed_s": 0.16237129201181233
+    },
+    {
+      "environment": "frozen-lake",
+      "method": "rm-mp",
+      "seed": 0,
+      "initial_damping": 0.6,
+      "converged": false,
+      "iterations": 2,
+      "final_residual": 399999960000.0,
+      "final_damping": 0.6,
+      "adaptive_damping": false,
+      "action_distribution": [
+        0.0922925,
+        0.44393912,
+        0.37071425,
+        0.0922925,
+        0.0007616423
+      ],
+      "elapsed_s": 0.15805358299985528
+    },
+    {
+      "environment": "frozen-lake",
+      "method": "rm-mp",
+      "seed": 0,
+      "initial_damping": 0.75,
+      "converged": false,
+      "iterations": 2,
+      "final_residual": 249999980000.0,
+      "final_damping": 0.75,
+      "adaptive_damping": false,
+      "action_distribution": [
+        0.06407586,
+        0.49136564,
+        0.38020816,
+        0.06407586,
+        0.00027456766
+      ],
+      "elapsed_s": 0.16274195816367865
+    },
+    {
+      "environment": "frozen-lake",
+      "method": "rm-mp",
+      "seed": 0,
+      "initial_damping": 0.9,
+      "converged": false,
+      "iterations": 2,
+      "final_residual": 100000010000.0,
+      "final_damping": 0.9,
+      "adaptive_damping": false,
+      "action_distribution": [
+        0.046648905,
+        0.5277634,
+        0.37884966,
+        0.046648905,
+        8.905044e-05
+      ],
+      "elapsed_s": 0.16015704185701907
+    },
+    {
+      "environment": "frozen-lake",
+      "method": "aif-mp",
+      "seed": 0,
+      "initial_damping": 0.25,
+      "converged": false,
+      "iterations": 2,
+      "final_residual": 125000010000.0,
+      "final_damping": 0.25,
+      "adaptive_damping": false,
+      "action_distribution": [
+        8.453945e-06,
+        9.238842e-06,
+        7.9143165e-06,
+        8.453945e-06,
+        0.99996597
+      ],
+      "elapsed_s": 0.20560891600325704
+    },
+    {
+      "environment": "frozen-lake",
+      "method": "aif-mp",
+      "seed": 0,
+      "initial_damping": 0.4,
+      "converged": false,
+      "iterations": 2,
+      "final_residual": 80000060000.0,
+      "final_damping": 0.4,
+      "adaptive_damping": false,
+      "action_distribution": [
+        3.706118e-07,
+        4.1420506e-07,
+        3.4732716e-07,
+        3.706118e-07,
+        0.9999985
+      ],
+      "elapsed_s": 0.20529333292506635
+    },
+    {
+      "environment": "frozen-lake",
+      "method": "aif-mp",
+      "seed": 0,
+      "initial_damping": 0.5,
+      "converged": false,
+      "iterations": 2,
+      "final_residual": 500000000000.0,
+      "final_damping": 0.5,
+      "adaptive_damping": false,
+      "action_distribution": [
+        1.13457126e-07,
+        1.2623256e-07,
+        1.0394863e-07,
+        1.13457126e-07,
+        0.9999995
+      ],
+      "elapsed_s": 0.20881404099054635
+    },
+    {
+      "environment": "frozen-lake",
+      "method": "aif-mp",
+      "seed": 0,
+      "initial_damping": 0.6,
+      "converged": false,
+      "iterations": 2,
+      "final_residual": 399999960000.0,
+      "final_damping": 0.6,
+      "adaptive_damping": false,
+      "action_distribution": [
+        4.354485e-08,
+        4.770895e-08,
+        3.836902e-08,
+        4.354485e-08,
+        0.9999999
+      ],
+      "elapsed_s": 0.20658220793120563
+    },
+    {
+      "environment": "frozen-lake",
+      "method": "aif-mp",
+      "seed": 0,
+      "initial_damping": 0.75,
+      "converged": false,
+      "iterations": 2,
+      "final_residual": 250000050000.0,
+      "final_damping": 0.75,
+      "adaptive_damping": false,
+      "action_distribution": [
+        9.76764e-09,
+        1.0721967e-08,
+        8.224644e-09,
+        9.76764e-09,
+        1.0
+      ],
+      "elapsed_s": 0.2092245421372354
+    },
+    {
+      "environment": "frozen-lake",
+      "method": "aif-mp",
+      "seed": 0,
+      "initial_damping": 0.9,
+      "converged": false,
+      "iterations": 2,
+      "final_residual": 100000070000.0,
+      "final_damping": 0.9,
+      "adaptive_damping": false,
+      "action_distribution": [
+        1.0337401e-09,
+        2.2162523e-09,
+        1.5965868e-09,
+        1.0337401e-09,
+        1.0
+      ],
+      "elapsed_s": 0.20829104189760983
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "config": {
+    "environment": "wumpus_world",
+    "grid_size": 2,
+    "n_configs": 2,
+    "n_pits": 1,
+    "obs_noise": 0.1,
+    "pos_noise": 0.1,
+    "slip_prob": 0.0,
+    "sense_cost": 0.5,
+    "planning_method": "vbp-channel",
+    "n_episodes": 0,
+    "max_steps": 0,
+    "planning_horizon": 1,
+    "planning_iterations": 1,
+    "receding_horizon": false,
+    "seed_start": 0
+  },
+  "results": {
+    "success_rate": 0.0,
+    "avg_steps": 0.0,
+    "avg_reward": 0.0,
+    "successes": 0,
+    "total_time_s": 0.0021673957526218146
+  }
+}

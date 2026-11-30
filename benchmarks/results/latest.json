@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "fixture": {
+    "name": "tiny-s2-k2-a2-h2-i2",
+    "dtype": "Float32",
+    "transition_path": "dense",
+    "goal_form": "theta_preference"
+  },
+  "methodology": {
+    "compile_separated": true,
+    "jit": false,
+    "warm_sample_scope": "compiled_native_process_wall",
+    "includes_process_startup": true,
+    "warm_runs_per_planner": 9
+  },
+  "compile_seconds": 12.089523124974221,
+  "planners": [
+    {
+      "planning_method": "loopy-vbp",
+      "native_policy": [
+        0.34874064,
+        0.6512594
+      ],
+      "first_execution_seconds": 0.4000569590134546,
+      "warm_execution_seconds": [
+        0.011878625024110079,
+        0.01093012501951307,
+        0.01304112491197884,
+        0.012994708027690649,
+        0.013112167012877762,
+        0.012762332917191088,
+        0.012833999935537577,
+        0.014952791971154511,
+        0.014854207984171808
+      ],
+      "warm_median_seconds": 0.012994708027690649,
+      "warm_q1_seconds": 0.012320478970650584,
+      "warm_q3_seconds": 0.013983187498524785,
+      "warm_iqr_seconds": 0.0016627085278742015
+    },
+    {
+      "planning_method": "loopy",
+      "native_policy": [
+        0.5906499,
+        0.40935016
+      ],
+      "first_execution_seconds": 0.014830708038061857,
+      "warm_execution_seconds": [
+        0.015128750004805624,
+        0.015988999977707863,
+        0.01588675007224083,
+        0.015317459008656442,
+        0.015974874957464635,
+        0.015459874994121492,
+        0.015473500010557473,
+        0.01558795792516321,
+        0.01609062496572733
+      ],
+      "warm_median_seconds": 0.01558795792516321,
+      "warm_q1_seconds": 0.015388667001388967,
+      "warm_q3_seconds": 0.01598193746758625,
+      "warm_iqr_seconds": 0.0005932704661972821
+    },
+    {
+      "planning_method": "region-extended",
+      "native_policy": [
+        0.5944908,
+        0.40550914
+      ],
+      "first_execution_seconds": 0.014297459041699767,
+      "warm_execution_seconds": [
+        0.013675166992470622,
+        0.014245041995309293,
+        0.014093958889134228,
+        0.013677500071935356,
+        0.01332987507339567,
+        0.014222499914467335,
+        0.013863999978639185,
+        0.013308249996043742,
+        0.014462208026088774
+      ],
+      "warm_median_seconds": 0.013863999978639185,
+      "warm_q1_seconds": 0.013502521032933146,
+      "warm_q3_seconds": 0.014233770954888314,
+      "warm_iqr_seconds": 0.0007312499219551682
+    },
+    {
+      "planning_method": "dyn-channel",
+      "native_policy": [
+        0.6388573,
+        0.36114272
+      ],
+      "first_execution_seconds": 0.015867665992118418,
+      "warm_execution_seconds": [
+        0.01790175004862249,
+        0.017050000024028122,
+        0.016899750102311373,
+        0.016134792007505894,
+        0.016211749985814095,
+        0.016408666968345642,
+        0.01616083411499858,
+        0.016154791926965117,
+        0.01658875006251037
+      ],
+      "warm_median_seconds": 0.016408666968345642,
+      "warm_q1_seconds": 0.016157813020981848,
+      "warm_q3_seconds": 0.016974875063169748,
+      "warm_iqr_seconds": 0.0008170620421878994
+    },
+    {
+      "planning_method": "nuijten",
+      "native_policy": [
+        0.52000743,
+        0.4799926
+      ],
+      "first_execution_seconds": 0.016400541993789375,
+      "warm_execution_seconds": [
+        0.016452374984510243,
+        0.014995125005953014,
+        0.013641875004395843,
+        0.014287333004176617,
+        0.014171834103763103,
+        0.014781333040446043,
+        0.013659791089594364,
+        0.01345545903313905,
+        0.01304570899810642
+      ],
+      "warm_median_seconds": 0.014171834103763103,
+      "warm_q1_seconds": 0.013548667018767446,
+      "warm_q3_seconds": 0.014888229023199528,
+      "warm_iqr_seconds": 0.0013395620044320822
+    },
+    {
+      "planning_method": "vbp-channel",
+      "native_policy": [
+        0.640478,
+        0.35952204
+      ],
+      "first_execution_seconds": 0.013235124992206693,
+      "warm_execution_seconds": [
+        0.013800750020891428,
+        0.013666374958120286,
+        0.013426749967038631,
+        0.013779417029581964,
+        0.012941958964802325,
+        0.013989542028866708,
+        0.012679624953307211,
+        0.013639750075526536,
+        0.013946208055131137
+      ],
+      "warm_median_seconds": 0.013666374958120286,
+      "warm_q1_seconds": 0.013184354465920478,
+      "warm_q3_seconds": 0.013873479038011283,
+      "warm_iqr_seconds": 0.0006891245720908046
+    },
+    {
+      "planning_method": "precise-info-seeking",
+      "native_policy": [
+        0.64002913,
+        0.3599709
+      ],
+      "first_execution_seconds": 0.013325667008757591,
+      "warm_execution_seconds": [
+        0.013817208004184067,
+        0.013370999949984252,
+        0.013794000027701259,
+        0.013751916936598718,
+        0.01309895794838667,
+        0.013529916992411017,
+        0.01338495803065598,
+        0.013449792051687837,
+        0.01293225004337728
+      ],
+      "warm_median_seconds": 0.013449792051687837,
+      "warm_q1_seconds": 0.01323497894918546,
+      "warm_q3_seconds": 0.013772958482149988,
+      "warm_iqr_seconds": 0.0005379795329645276
+    },
+    {
+      "planning_method": "active-inference",
+      "native_policy": [
+        0.63661105,
+        0.36338896
+      ],
+      "first_execution_seconds": 0.01270604191813618,
+      "warm_execution_seconds": [
+        0.01323354197666049,
+        0.013348583015613258,
+        0.013207749929279089,
+        0.012840583105571568,
+        0.012523417011834681,
+        0.013449167017824948,
+        0.013088334002532065,
+        0.01301145798061043,
+        0.01264154096134007
+      ],
+      "warm_median_seconds": 0.013088334002532065,
+      "warm_q1_seconds": 0.012741062033455819,
+      "warm_q3_seconds": 0.013291062496136874,
+      "warm_iqr_seconds": 0.0005500004626810551
+    }
+  ],
+  "representative_samples": [
+    {
+      "name": "minigrid-3x3-active-precomputed-sparse",
+      "environment": "minigrid",
+      "planning_method": "active-inference",
+      "transition_path": "precomputed_deterministic_sparse",
+      "n_states": 108,
+      "n_static": 9,
+      "n_actions": 7,
+      "planning_horizon": 1,
+      "planning_iterations": 1,
+      "native_policy": [
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715,
+        0.14285715
+      ],
+      "first_execution_seconds": 0.061701000086031854,
+      "warm_execution_seconds": [
+        0.07467870903201401,
+        0.0633509160252288,
+        0.0681528749410063
+      ],
+      "warm_median_seconds": 0.0681528749410063,
+      "warm_q1_seconds": 0.0633509160252288,
+      "warm_q3_seconds": 0.07467870903201401,
+      "warm_iqr_seconds": 0.011327793006785214
+    }
+  ]
+}

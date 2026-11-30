@@ -1,0 +1,25 @@
+{
+  "config": {
+    "grid_size": 3,
+    "env_name": "MiniGrid-DoorKey-5x5-v0",
+    "planning_method": "region-extended",
+    "fov_size": 3,
+    "n_episodes": 0,
+    "max_steps": 0,
+    "planning_horizon": 1,
+    "receding_horizon": false,
+    "inference_iterations": 0,
+    "planning_iterations": 1,
+    "no_orientation": false,
+    "damping": 0.5,
+    "obs_alpha": 0.0,
+    "seed_start": 0
+  },
+  "results": {
+    "success_rate": 0.0,
+    "avg_steps": 0.0,
+    "avg_reward": 0.0,
+    "successes": 0,
+    "total_time_s": 0.07735091148060746
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "dataset": {
+    "source": "synthetic motor-imagery surrogate (not physiological evidence)",
+    "trials": 240,
+    "channels": 4,
+    "samples": 256,
+    "sampling_hz": 128.0,
+    "subjects": 6,
+    "evaluation": "leave-one-subject-out"
+  },
+  "feature_extraction": "4 windows; log mu (8-13 Hz) and beta (13-30 Hz) power",
+  "models": {
+    "logistic_regression": {
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "log_loss": 0.007252673954505795,
+      "brier": 0.000226616859812713,
+      "decision_windows": 4.0,
+      "elapsed_seconds": 0.00823415982692192
+    },
+    "lif_snn": {
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "log_loss": 0.15124813741647036,
+      "brier": 0.021802578312650398,
+      "decision_windows": 4.0,
+      "mean_spike_rate": 0.3022406684027778,
+      "elapsed_seconds": 0.07128854864276946
+    },
+    "sequential_aif": {
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "log_loss": 0.0007306513067313918,
+      "brier": 8.680486315030916e-06,
+      "decision_windows": 1.0083333333333333,
+      "elapsed_seconds": 0.021462986012920737
+    }
+  },
+  "folds": [
+    {
+      "subject": "0",
+      "models": {
+        "logistic_regression": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "log_loss": 0.01044505687870006,
+          "brier": 0.0005802728202943293,
+          "decision_windows": 4.0,
+          "elapsed_seconds": 0.008406250039115548
+        },
+        "lif_snn": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "log_loss": 0.1432733132057475,
+          "brier": 0.019859346903740673,
+          "decision_windows": 4.0,
+          "mean_spike_rate": 0.32507595486111107,
+          "elapsed_seconds": 0.07120216707699001
+        },
+        "sequential_aif": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "log_loss": 0.0009967499656093933,
+          "brier": 7.2812454490887155e-06,
+          "decision_windows": 1.025,
+          "elapsed_seconds": 0.022037541959434748
+        }
+      }
+    },
+    {
+      "subject": "1",
+      "models": {
+        "logistic_regression": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "log_loss": 0.007744325577896831,
+          "brier": 0.00017484276046456673,
+          "decision_windows": 4.0,
+          "elapsed_seconds": 0.008243791991844773
+        },
+        "lif_snn": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "log_loss": 0.1454187839446357,
+          "brier": 0.019898392895770438,
+          "decision_windows": 4.0,
+          "mean_spike_rate": 0.28263888888888894,
+          "elapsed_seconds": 0.0714052498806268
+        },
+        "sequential_aif": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "log_loss": 0.001376518281741692,
+          "brier": 2.101514704962578e-05,
+          "decision_windows": 1.0,
+          "elapsed_seconds": 0.02067891717888415
+        }
+      }
+    },
+    {
+      "subject": "2",
+      "models": {
+        "logistic_regression": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "log_loss": 0.007539391769882496,
+          "brier": 0.0001779805617669563,
+          "decision_windows": 4.0,
+          "elapsed_seconds": 0.008178042015060782
+        },
+        "lif_snn": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "log_loss": 0.14481797496255563,
+          "brier": 0.01977017901328607,
+          "decision_windows": 4.0,
+          "mean_spike_rate": 0.2789930555555556,
+          "elapsed_seconds": 0.07106012501753867
+        },
+        "sequential_aif": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "log_loss": 0.00024830495983669637,
+          "brier": 1.409940901385592e-06,
+          "decision_windows": 1.0,
+          "elapsed_seconds": 0.020902958000078797
+        }
+      }
+    },
+    {
+      "subject": "3",
+      "models": {
+        "logistic_regression": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "log_loss": 0.011231097833588556,
+          "brier": 0.00037143320618675875,
+          "decision_windows": 4.0,
+          "elapsed_seconds": 0.008301957976073027
+        },
+        "lif_snn": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "log_loss": 0.1699111473932042,
+          "brier": 0.027765997606573427,
+          "decision_windows": 4.0,
+          "mean_spike_rate": 0.3157118055555556,
+          "elapsed_seconds": 0.07174429181031883
+        },
+        "sequential_aif": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "log_loss": 0.0011655935706714397,
+          "brier": 1.8280258056870755e-05,
+          "decision_windows": 1.025,
+          "elapsed_seconds": 0.021844625007361174
+        }
+      }
+    },
+    {
+      "subject": "4",
+      "models": {
+        "logistic_regression": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "log_loss": 0.003259882964851016,
+          "brier": 3.1902063941980285e-05,
+          "decision_windows": 4.0,
+          "elapsed_seconds": 0.008237874833866954
+        },
+        "lif_snn": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "log_loss": 0.13237691781479505,
+          "brier": 0.016741168558789522,
+          "decision_windows": 4.0,
+          "mean_spike_rate": 0.30564236111111115,
+          "elapsed_seconds": 0.07134325010702014
+        },
+        "sequential_aif": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "log_loss": 0.000373068026927561,
+          "brier": 2.4568226084694318e-06,
+          "decision_windows": 1.0,
+          "elapsed_seconds": 0.021843708120286465
+        }
+      }
+    },
+    {
+      "subject": "5",
+      "models": {
+        "logistic_regression": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "log_loss": 0.0032962887021158113,
+          "brier": 2.3269746221686643e-05,
+          "decision_windows": 4.0,
+          "elapsed_seconds": 0.008037042105570436
+        },
+        "lif_snn": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "log_loss": 0.1716906871778841,
+          "brier": 0.026780384897742267,
+          "decision_windows": 4.0,
+          "mean_spike_rate": 0.30538194444444444,
+          "elapsed_seconds": 0.0709762079641223
+        },
+        "sequential_aif": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "log_loss": 0.0002236730356015694,
+          "brier": 1.6395038247452268e-06,
+          "decision_windows": 1.0,
+          "elapsed_seconds": 0.02147016581147909
+        }
+      }
+    }
+  ]
+}

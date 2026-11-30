@@ -1,0 +1,8 @@
+environment,method,episodes,successes,success_rate,avg_reward,avg_steps,good_rock_retrieval,total_good_collected,total_good_rocks,episodes_with_good_rocks,elapsed_s
+frozen-lake,bp,1,0,0.0,0.0,5.0,,0,0,0,0.3786160838790238
+frozen-lake,vbp,1,0,0.0,0.0,5.0,,0,0,0,0.37246374995447695
+frozen-lake,rm-mp,1,0,0.0,0.0,5.0,,0,0,0,0.39384004194289446
+frozen-lake,nuijten-mp,1,0,0.0,0.0,5.0,,0,0,0,0.4308681250549853
+frozen-lake,aif-mp,1,0,0.0,0.0,5.0,,0,0,0,0.5035590408369899
+wumpus-world,bp,1,0,0.0,0.0,16.0,,0,0,0,0.5794788331259042
+rocksample-authors-code,bp,1,1,1.0,1.0,3.0,0.0,0,2,1,9.054391833022237
